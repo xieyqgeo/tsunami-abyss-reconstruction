@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+matplotlib
+xarray
+xdas
+h5py
+jupyterlab

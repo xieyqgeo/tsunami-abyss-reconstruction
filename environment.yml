@@ -1,0 +1,15 @@
+name: tsunami-abyss
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - h5py
+  - jupyterlab
+  - matplotlib
+  - numpy
+  - pandas
+  - scipy
+  - xarray
+  - pip
+  - pip:
+      - xdas
