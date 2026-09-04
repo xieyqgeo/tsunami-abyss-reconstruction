@@ -51,7 +51,7 @@ Step 2:
 The synthetic and DAS sampling intervals are 30 s and 8 s, respectively, and
 are retained in the Step 1/Step 2 NPZ metadata.
 
-## Step 2 conversion from strain rate to water elevation rate, integration and preparation for reconstruction
+## Step 2 conversion, integration and preparation for reconstruction
 
 All processing parameters are defined together near the top of
 `code/step2_conversion.ipynb`; they can be adjusted for sensitivity analyses.
