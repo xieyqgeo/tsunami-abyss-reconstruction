@@ -1,4 +1,4 @@
-# Observation-Driven Tsunami Reconstruction
+# DAS Observation-Driven Tsunami Reconstruction
 
 This package contains the Python/Jupyter workflow, the processed Step 2
 inputs, and the observation-driven PCOMCOT reconstruction-input package. The
