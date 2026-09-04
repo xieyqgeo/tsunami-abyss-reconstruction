@@ -11,8 +11,8 @@ The corresponding data and code archive is available from Zenodo at
    SER.N, and SER.S 8-s DAS recordings and writes the six NPZ products used by
    Step 2. Raw DAS recordings are required only to rerun this step.
 2. `code/step2_conversion.ipynb` calibrates DAS strain rate to
-   water-elevation rate, applies the selected cross-segment geographic median,
-   integrates the station waveforms, and writes the reconstruction grid and
+   water-elevation rate, applies cross-segment spatial median filtering,
+   time integrates the station waveforms, and writes the reconstruction grid and
    `pcomcot_input/` package.
 3. `code/step3_reconstruction.ipynb` checks the input package, plots the
    converted cable input, documents the external model run, and post-processes
