@@ -104,20 +104,20 @@ package:
   readable coordinates, weights, grid input, and provenance.
 
 The waveform files are stored in reverse chronological order because the
-legacy F3.0 reader reverses the water-height array internally; this
+external PCOMCOT F3.0 time-reversal branch reader reverses the water-height array internally; this
 twice-reversed convention is retained as one coupled workflow. The terminal
-7200 s sample is set to zero only in the solver waveform files.
+7200 s sample is set to zero only in the solver waveform files. 
 
 `data/step3_reconstruction/case_inputs/` contains the static files required
-at the external F3.0 case root: `pcomcot.ctl`, `FaultParameters.ctl`,
+at the external PCOMCOT F3.0 time-reversal branch case root: `pcomcot.ctl`, `FaultParameters.ctl`,
 `layer01.xyz`, `_bathymetry01.dat`, `_xcoordinate01.dat`, and
 `_ycoordinate01.dat`. To run the model, copy `case_inputs/` to the
-authorized external F3.0 case root and then copy the contents of
+authorized external PCOMCOT F3.0 time-reversal branch case root and then copy the contents of
 `pcomcot_input/` to that same root.
 
 ## PCOMCOT version and scope
 
-The solver is a legacy third-party PCOMCOT F3.0 time-reversal branch, supplied
+The solver is a third-party PCOMCOT F3.0 time-reversal branch, supplied
 privately by an author of An and Meng (2017). It is distinct from the public
 PCOMCOT 2.1 repository and is not redistributed here without upstream
 permission. Its required feature is simultaneous forcing at multiple spatial
