@@ -26,7 +26,7 @@ conda env create -f environment.yml
 conda activate tsunami-abyss
 ```
 
-## Step 1 raw input
+## Step 1 raw data preprocessing
 
 Raw DAS recordings are not included. To rerun Step 1, obtain the three
 zero-phase-filtered, 8-s sampled source directories from the authors and set
@@ -51,7 +51,7 @@ Step 2:
 The synthetic and DAS sampling intervals are 30 s and 8 s, respectively, and
 are retained in the Step 1/Step 2 NPZ metadata.
 
-## Selected Step 2 configuration
+## Step 2 conversion from strain rate to water elevation rate, integration and preparation for reconstruction
 
 All processing parameters are defined together near the top of
 `code/step2_conversion.ipynb`; they can be adjusted for sensitivity analyses.
