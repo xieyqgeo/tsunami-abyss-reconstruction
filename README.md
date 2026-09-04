@@ -1,10 +1,9 @@
 # DAS Observation-Driven Tsunami Reconstruction
 
-This package contains the Python/Jupyter workflow, the processed Step 2
-inputs, and the observation-driven PCOMCOT reconstruction-input package. The
-selected reconstruction input uses a geographic two-dimensional spatial median
-across CCN.N, SER.N, and SER.S, with onshore DAS channels excluded from each
-median.
+This package contains the Python/Jupyter workflow for the DAS recording data preprocessing, conversion from strain rate to water elevation, and the preparation of the input files for wavefield reconstruction using PCOMCOT.
+
+The corresponding data and code archive is available from Zenodo at
+[https://doi.org/10.5281/zenodo.22283980](https://doi.org/10.5281/zenodo.22283980).
 
 ## Contents and run order
 
